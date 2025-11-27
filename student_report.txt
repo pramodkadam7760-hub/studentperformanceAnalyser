@@ -1,0 +1,18 @@
+------ STUDENT PERFORMANCE REPORT ------
+
+>>> Sorted by Total Marks (High to Low)
+Anita - Math: 76 | VLSI: 95 | Python: 89 | TOTAL: 260
+Vaishnavi - Math: 92 | VLSI: 81 | Python: 84 | TOTAL: 257
+Pramod - Math: 85 | VLSI: 78 | Python: 92 | TOTAL: 255
+Rohan - Math: 90 | VLSI: 88 | Python: 75 | TOTAL: 253
+
+>>> Top Performer:
+Anita with 260 marks
+
+>>> Lowest Performer:
+Rohan with 253 marks
+
+>>> Subject-wise Toppers:
+Math     : Vaishnavi (92)
+VLSI     : Anita (95)
+Python   : Pramod (92)
